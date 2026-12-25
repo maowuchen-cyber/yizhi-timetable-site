@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一纸课表 · 像纸质课表一样简单</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #5c6675;
+      --accent: #2c6282;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1419;
+        --card: #182028;
+        --text: #eef2f6;
+        --muted: #9aa7b8;
+        --accent: #67a9cf;
+        --border: #2a3542;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 40px 16px;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 10px; font-size: 30px; }
+    p { color: var(--muted); font-size: 16px; margin: 0 0 26px; }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .links a.primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>一纸课表</h1>
+    <p>导入每周课表截图或照片，本机离线识别课程，在 App、系统日历与桌面小组件里随时查看当天与整周安排。无需注册，数据留在本机。</p>
+    <div class="links">
+      <a class="primary" href="./support.html">技术支持与帮助</a>
+      <a href="./privacy.html">隐私政策</a>
+    </div>
+  </main>
+</body>
+</html>

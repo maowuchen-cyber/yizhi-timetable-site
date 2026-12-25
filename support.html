@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一纸课表 · 技术支持</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1c2430;
+      --muted: #5c6675;
+      --accent: #2c6282;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1419;
+        --card: #182028;
+        --text: #eef2f6;
+        --muted: #9aa7b8;
+        --accent: #67a9cf;
+        --border: #2a3542;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 28px 16px 64px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    nav {
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    h1 { margin: 0 0 12px; font-size: 28px; line-height: 1.3; }
+    h2 { margin: 28px 0 10px; font-size: 19px; color: var(--accent); }
+    p, li { font-size: 15px; }
+    .contact {
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 18px 0 24px;
+    }
+    a { color: var(--accent); }
+    @media (max-width: 600px) {
+      main { padding: 22px 18px; }
+      h1 { font-size: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">一纸课表</a>
+      <a href="./privacy.html">隐私政策</a>
+      <a href="./support.html">技术支持</a>
+    </nav>
+
+    <h1>《一纸课表》技术支持</h1>
+    <p>感谢使用《一纸课表》。如果你在导入课表、系统日历同步、桌面小组件或购买恢复过程中遇到任何问题，欢迎先查阅下方常见问题，或直接发邮件联系我们。</p>
+
+    <div class="contact">
+      <strong>联系支持邮箱：</strong><a href="mailto:bruce20221130@gmail.com">bruce20221130@gmail.com</a><br>
+      反馈识别或显示问题时，欢迎附上 iOS 系统版本、App 版本以及问题简述（请勿发送包含个人敏感信息的截图）。
+    </div>
+
+    <h2>常见问题</h2>
+
+    <h3>1. 课表图片识别不够准确怎么办？</h3>
+    <ul>
+      <li>尽量使用清晰、正向、未过度裁剪的课表截图或照片，保留顶部的星期列头（如「星期一」/「周一」/「MON」）和左侧时间段。</li>
+      <li>识别完成后，在核对页可以点击顶部缩略图放大对照原图，并直接修改课程名、时间或地点。</li>
+      <li>也可以随时在首页点击「课表原图」查看完整高清原图。</li>
+    </ul>
+
+    <h3>2. 如何与 iPhone 系统日历同步？</h3>
+    <ul>
+      <li>导入课表核对保存时，可以勾选将课程写入系统日历；也可以在首页直接查看系统日历中已有的安排。</li>
+      <li>如果导入课表与系统日历原有事项时间重叠，保存时会弹出提示，可选择「在 App 内隐藏重叠日历项」或「同时保留显示」，App 不会删除你原本的系统日历事件。</li>
+    </ul>
+
+    <h3>3. 桌面小组件没有及时刷新怎么办？</h3>
+    <ul>
+      <li>在桌面长按空白处 → 点左上角「+」→ 搜索「一纸课表」，选择小、中、大号或锁屏小组件添加。</li>
+      <li>导入或修改课表后小组件会自动请求刷新；如系统延迟刷新，打开一次 App 即可触发更新。</li>
+    </ul>
+
+    <h3>4. 免费试用与永久解锁说明</h3>
+    <ul>
+      <li>首次使用可开启 30 天免费试用，试用结束后<strong>不会自动扣费</strong>，已导入的课表数据会保留在本机。</li>
+      <li>永久解锁为一次性非消耗型内购，换机或重装 App 后，在「设置 → 试用与解锁」中点击「恢复购买」即可恢复权益。</li>
+    </ul>
+  </main>
+</body>
+</html>
